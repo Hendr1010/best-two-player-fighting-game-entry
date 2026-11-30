@@ -1,8 +1,8 @@
 # DUEL SENJA — Bara vs Tirta
 
-[![Competition](https://make.fun/api/competitions/best-two-player-fighting-game-20261129-1200/badge.svg)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
-[![Rank](https://make.fun/api/competitions/best-two-player-fighting-game-20261129-1200/rank.svg)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
-[![Reward](https://make.fun/api/competitions/best-two-player-fighting-game-20261129-1200/reward.svg)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/Hendr1010/best-two-player-fighting-game-entry/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/Hendr1010/best-two-player-fighting-game-entry/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
 
 A complete, original two-player fighting game that runs offline in a desktop browser from its own static files. Two fighters share one screen on a pier at sunset: **BARA** (fire — tall, slow, long kick, heavy fireball) versus **TIRTA** (water — short, fast jabs, high jump, quick wave).
 
